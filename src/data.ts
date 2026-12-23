@@ -139,11 +139,5 @@ export const courses = [
   { name: 'Desenvolvedor Júnior Full Stack', place: 'Jovem Tech, 600h', when: '2026' },
   { name: 'Inteligência Artificial Industrial', place: 'SENAI, 200h', when: '2026' },
   { name: 'Microsoft Power BI, básico', place: 'Senac, 40h', when: '2026' },
-  { name: 'Introdução ao Python', place: 'UNIT, 4h', when: '2026' },
   { name: 'Top Notch Fundamentals 1A', place: 'Essential English Course, 60h', when: '2025' },
-  { name: 'Fundamentos da Linguagem de Programação Java', place: 'DIO, 2h', when: '2025' },
-  { name: 'Introdução ao Java com a Riachuelo', place: 'DIO', when: '2025' },
-  { name: 'Estruturas de Controle em Java', place: 'DIO', when: '2025' },
-  { name: 'Versionamento de Código com Git e GitHub', place: 'DIO', when: '2024' },
-  { name: 'Python Essentials', place: 'SENAI, 40h', when: '2024' },
 ]
