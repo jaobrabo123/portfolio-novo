@@ -4,6 +4,7 @@ import logo from './assets/vsrepository.webp'
 import { Code } from './Code'
 import { CopyButton } from './CopyButton'
 import { packages } from './data'
+import { useDownloads } from './downloads'
 import {
   describe,
   fields,
@@ -57,6 +58,7 @@ export function VSRepository() {
     { joiner: 'Or', field: 'Email', filter: 'EndsWith' },
   ])
   const [stack, setStack] = useState<Stack>('prisma')
+  const downloads = useDownloads()
   const pieces = useRef<HTMLDivElement>(null)
 
   const method = describe(operation, conditions)
@@ -106,8 +108,8 @@ export function VSRepository() {
             interpreta e o TypeScript confere os tipos.
           </p>
           <p>
-            É inspirada no Spring Data JPA e funciona com mais de um ORM por meio de adapters. Já passou de 15 mil
-            downloads no npm. A versão 3, mostrada aqui, está em desenvolvimento na tag dev.
+            É inspirada no Spring Data JPA e funciona com mais de um ORM por meio de adapters. {downloads} A
+            versão 3, mostrada aqui, está em desenvolvimento na tag dev.
           </p>
         </div>
         <img

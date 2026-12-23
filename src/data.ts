@@ -64,6 +64,17 @@ export const projects: Project[] = [
     ],
   },
   {
+    name: 'MV Estoques',
+    text: 'Sistema de controle de estoque e vendas, em desenvolvimento. Os repositórios usam o VSRepository com o adapter do MikroORM.',
+    tech: 'TypeScript, NestJS, MikroORM, PostgreSQL e VSRepository',
+  },
+  {
+    name: 'Coworking',
+    text: 'API de reserva de salas que criei para treinar autenticação completa no NestJS: MFA, passkeys, login com OIDC e magic link.',
+    tech: 'TypeScript, NestJS, MikroORM, PostgreSQL e VSRepository',
+    links: [{ label: 'Ver o código', href: 'https://github.com/jaobrabo123/coworking' }],
+  },
+  {
     name: 'EmpreGo',
     text: 'Plataforma que divulga e recomenda vagas de emprego, com autenticação, chat em tempo real e cache em Redis.',
     tech: 'Node.js, TypeScript, Express, React, PostgreSQL, Redis, Socket.io, Prisma e Azure',
