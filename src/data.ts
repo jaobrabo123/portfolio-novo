@@ -36,7 +36,7 @@ export const packages = [
   {
     name: 'Adapter do MikroORM',
     pkg: '@vsrepo/mikro-orm-adapter',
-    text: 'Liga o VSRepository ao MikroORM 7, em qualquer driver SQL.',
+    text: 'Liga o VSRepository ao MikroORM 7.',
     href: 'https://github.com/VSRepository/VSRepoMikroOrmAdapter',
   },
   {
