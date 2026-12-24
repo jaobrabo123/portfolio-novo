@@ -9,8 +9,8 @@ export const operations = {
 } as const
 
 export const fields = {
-  Email: { type: 'string', says: 'cujo e-mail', sample: ['"ana@email.com"', '"bia@email.com"'], part: '"@email.com"' },
-  Name: { type: 'string', says: 'cujo nome', sample: ['"Ana"', '"Bia"'], part: '"An"' },
+  Email: { type: 'string', says: 'cujo e-mail', sample: ['"joao@email.com"', '"pedro@email.com"'], part: '"@email.com"' },
+  Name: { type: 'string', says: 'cujo nome', sample: ['"João"', '"Pedro"'], part: '"Jo"' },
   Age: { type: 'number', says: 'cuja idade', sample: ['18', '30'], part: '18' },
 } as const
 
